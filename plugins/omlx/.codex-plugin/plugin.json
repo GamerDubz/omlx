@@ -1,0 +1,49 @@
+{
+  "name": "omlx",
+  "version": "0.1.0",
+  "description": "Skills for running, calling, administering, and integrating with the oMLX Apple Silicon LLM server.",
+  "author": {
+    "name": "jundot",
+    "email": "junkim.dot@gmail.com",
+    "url": "https://github.com/jundot"
+  },
+  "homepage": "https://omlx.ai",
+  "repository": "https://github.com/jundot/omlx",
+  "license": "Apache-2.0",
+  "keywords": [
+    "omlx",
+    "mlx",
+    "apple-silicon",
+    "llm",
+    "inference",
+    "openai-compatible",
+    "kv-cache",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "oMLX",
+    "shortDescription": "Local LLM server for Mac",
+    "longDescription": "Agent skills for oMLX, the Apple Silicon LLM inference server with continuous batching and tiered KV caching. Use them to start and configure `omlx serve`, call the OpenAI- and Anthropic-compatible APIs, manage models through the admin API, and launch coding tools (Codex, Claude Code, Copilot, and others) against a running server. Requires macOS on Apple Silicon. oMLX is an MCP client (it loads tools from MCP servers you configure); it does not ship its own MCP server.",
+    "developerName": "jundot",
+    "category": "Coding",
+    "capabilities": [
+      "Start and configure omlx serve",
+      "Call OpenAI and Anthropic APIs",
+      "Manage models via admin API",
+      "Launch coding-tool integrations",
+      "Wire MCP tools into oMLX"
+    ],
+    "websiteURL": "https://omlx.ai",
+    "logo": "./assets/icon.png",
+    "logoDark": "./assets/icon-dark.png",
+    "composerIcon": "./assets/icon.png",
+    "composerIconDark": "./assets/icon-dark.png",
+    "brandColor": "#111111",
+    "defaultPrompt": [
+      "Start oMLX and list available models.",
+      "Call /v1/chat/completions against my local oMLX server.",
+      "Launch Codex against the running oMLX server."
+    ]
+  }
+}

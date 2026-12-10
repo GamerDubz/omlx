@@ -1,0 +1,22 @@
+{
+  "name": "omlx",
+  "displayName": "oMLX",
+  "version": "0.1.0",
+  "description": "Skills for running, calling, administering, and integrating with the oMLX Apple Silicon LLM server.",
+  "author": {
+    "name": "jundot",
+    "email": "junkim.dot@gmail.com"
+  },
+  "homepage": "https://omlx.ai",
+  "repository": "https://github.com/jundot/omlx",
+  "license": "Apache-2.0",
+  "keywords": [
+    "omlx",
+    "mlx",
+    "apple-silicon",
+    "llm",
+    "inference",
+    "openai-compatible",
+    "agent-skills"
+  ]
+}

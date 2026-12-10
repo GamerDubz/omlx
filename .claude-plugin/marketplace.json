@@ -1,0 +1,26 @@
+{
+  "name": "omlx",
+  "description": "Agent skills marketplace for oMLX",
+  "owner": {
+    "name": "jundot",
+    "email": "junkim.dot@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "omlx",
+      "displayName": "oMLX",
+      "source": "./plugins/omlx",
+      "description": "Skills for running, calling, administering, and integrating with the oMLX Apple Silicon LLM server.",
+      "category": "development",
+      "keywords": [
+        "omlx",
+        "mlx",
+        "apple-silicon",
+        "llm",
+        "inference",
+        "openai-compatible",
+        "agent-skills"
+      ]
+    }
+  ]
+}

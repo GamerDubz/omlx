@@ -490,6 +490,28 @@ apps/omlx-mac/Scripts/build.sh release --rebuild-donor
 
 First cold build takes 10–20 minutes (venvstacks Python layer assembly). Subsequent builds reuse the cached `packaging/_export/` and finish in about 4 minutes. See [packaging/README.md](packaging/README.md) for the layer configuration and [apps/omlx-mac/](apps/omlx-mac/) for the Swift sources.
 
+## Agent skills / plugin marketplace
+
+This repository ships an agent-agnostic skills marketplace for coding agents that work with oMLX.
+
+**Generic (`.agents` marketplace)** — agents that read `.agents/plugins/marketplace.json` can install the local `omlx` plugin from `./plugins/omlx` (skills under `plugins/omlx/skills/`).
+
+**Claude Code**
+
+```bash
+/plugin marketplace add jundot/omlx
+/plugin install omlx@omlx
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add jundot/omlx
+codex plugin add omlx@omlx
+```
+
+The plugin teaches agents how to start and configure the server, call the OpenAI/Anthropic APIs, use the admin API, and launch integrations (including MCP client config). It does not bundle an MCP server: oMLX is an MCP client.
+
 ## Contributing
 
 Contributions are welcome! See [Contributing Guide](docs/CONTRIBUTING.md) for details.
